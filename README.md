@@ -15,7 +15,7 @@ Nothing on the site connects to a real company, product, account system, payment
 - **Original product mockups built entirely in HTML and CSS**: a full workspace dashboard, project overview, task detail, comment thread, kanban board, reporting view, and monthly calendar. No screenshots or external images are used.
 - **Lightweight vanilla stack**: semantic HTML, hand-written CSS, and a small amount of dependency-free JavaScript. No frameworks, build step, paid APIs, or third-party scripts.
 - **Accessible interactions**: skip link, landmarks, visible focus states, labelled controls, keyboard-friendly tabs, an accessible mobile menu, live form feedback, and reduced-motion support.
-- **Works without JavaScript**: all content stays visible and navigable. JavaScript only enhances the experience.
+- **Progressive enhancement**: content and styles are plain HTML and CSS. JavaScript adds the mobile menu, workflow panels, pricing toggle, scroll-spy, reveal motion, and form validation.
 - **SEO and sharing metadata** on every page, with local Open Graph image, sitemap, robots file, and custom 404.
 
 ## Pages
@@ -85,7 +85,7 @@ python3 -m http.server 8080
 # Then open http://localhost:8080
 ```
 
-Any static file server works. Open the site through a server rather than double-clicking files so that relative paths and `sessionStorage` behave like production.
+Any static file server works. Open the site through a server rather than double-clicking files so that relative paths and `sessionStorage` behave like production. JavaScript should stay enabled: the mobile menu, workflow step panels, pricing toggle, and form validation depend on it. Without JavaScript, the pages remain readable and the footer links still work, but those enhancements are inactive.
 
 ## Interactions
 
@@ -95,7 +95,7 @@ Any static file server works. Open the site through a server rather than double-
 - **Pricing toggle** (`pricing.html`): switches between monthly and annual sample prices and notes. It is a local UI demonstration only; no checkout exists.
 - **Feature scroll-spy** (`features.html`): highlights the current section in the sticky feature navigation.
 - **FAQ** (`pricing.html`): native `<details>` elements with a shared `name` for single-open behavior.
-- **Scroll reveals**: progressive enhancement via `IntersectionObserver`; content is fully visible when JavaScript is off or motion is reduced.
+- **Scroll reveals**: progressive enhancement via `IntersectionObserver`; reveal sections stay visible when JavaScript is off or motion is reduced.
 
 ## Contact form and optional endpoint
 
