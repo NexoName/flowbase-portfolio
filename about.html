@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — The concept and design philosophy behind Flowbase</title>
+  <meta name="description" content="Flowbase is a fictional SaaS concept created for portfolio demonstration. Read about its mission, product philosophy, design principles, and why it is not a real company.">
+  <meta name="theme-color" content="#4055ee">
+  <link rel="canonical" href="https://flowbase-portfolio.pages.dev/about.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flowbase">
+  <meta property="og:title" content="About Flowbase — Clarity, calm, and a concept built for the web">
+  <meta property="og:description" content="The idea, mission, and product philosophy behind the fictional Flowbase workspace concept.">
+  <meta property="og:url" content="https://flowbase-portfolio.pages.dev/about.html">
+  <meta property="og:image" content="https://flowbase-portfolio.pages.dev/assets/images/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Flowbase — a calmer workspace for projects, tasks and teams.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Flowbase — Clarity, calm, and a concept built for the web">
+  <meta name="twitter:description" content="The idea, mission, and product philosophy behind the fictional Flowbase workspace concept.">
+  <meta name="twitter:image" content="https://flowbase-portfolio.pages.dev/assets/images/og-cover.png">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M20 15a2 2 0 0 1-2 2H8l-4 3.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></symbol>
+    <symbol id="i-trending-up" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+  </svg>
+
+  <!-- Announcement bar -->
+  <section class="announce" data-announcement aria-label="Product announcement">
+    <div class="container announce__inner">
+      <span class="announce__tag"><span class="announce__dot" aria-hidden="true"></span>Flowbase 2.0</span>
+      <span class="announce__text">A calmer way to plan your week is here.</span>
+      <a class="announce__link" href="features.html#workflows">See what’s new <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      <button class="announce__close" type="button" aria-label="Dismiss announcement" data-dismiss-announcement>
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- Header -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Flowbase home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 7h9.5M8 12h11M5 17h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-name">flow<span>base</span></span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="features.html">Features</a></li>
+          <li><a class="nav-link" href="pricing.html">Pricing</a></li>
+          <li><a class="nav-link" href="about.html" aria-current="page">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-cta-item"><a class="btn btn--primary" href="contact.html">Get in touch <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm" href="contact.html">Get in touch <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu" data-nav-toggle>
+          <svg class="icon icon--menu" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Page hero -->
+    <section class="page-hero page-hero--center about-hero" aria-labelledby="about-hero-title">
+      <div class="container">
+        <div class="page-hero__inner">
+          <span class="eyebrow eyebrow--center">About Flowbase</span>
+          <h1 id="about-hero-title">Good work starts with <span class="serif">clarity.</span></h1>
+          <p class="lead">Flowbase is a fictional product concept built around a simple idea: teams do their best work when the path forward is clear, the context is close, and the noise is kept low.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concept -->
+    <section class="section section--white" id="concept" aria-labelledby="concept-title">
+      <div class="container">
+        <div class="concept-grid">
+          <div class="concept-copy reveal">
+            <span class="eyebrow">The concept</span>
+            <h2 id="concept-title">A workspace designed around how people actually work.</h2>
+            <p class="concept-copy__lead">Flowbase began as a design question: what would a project management tool look like if it were built to lower the temperature of a busy day, rather than raise it?</p>
+            <p>Too many work tools compete for attention. They reward constant checking, pile on notifications, and turn planning into a second job. This concept takes the opposite view. A workspace should hold the context, surface the next useful step, and then get out of the way.</p>
+            <p>So the product was imagined around six connected tools: project management, task tracking, team collaboration, workflow organization, progress reporting, and calendar planning. Each one is useful on its own. Together, they give a team one place to plan, move, and reflect.</p>
+          </div>
+
+          <aside class="concept-card reveal" aria-labelledby="concept-card-title">
+            <div class="concept-card__top">
+              <span class="concept-card__tag">Concept file</span>
+              <span class="concept-card__mark" aria-hidden="true"><svg class="icon"><use href="#i-layers"></use></svg></span>
+            </div>
+            <h3 id="concept-card-title">Flowbase, in short</h3>
+            <p class="concept-card__intro">A portfolio concept for a fictional team workspace, created to demonstrate design thinking and front-end craft.</p>
+            <dl class="concept-card__rows">
+              <div class="concept-row">
+                <dt>Type</dt>
+                <dd>Fictional SaaS product</dd>
+              </div>
+              <div class="concept-row">
+                <dt>Focus</dt>
+                <dd>Team workspace and project management</dd>
+              </div>
+              <div class="concept-row">
+                <dt>Purpose</dt>
+                <dd>Website design and development portfolio sample</dd>
+              </div>
+              <div class="concept-row">
+                <dt>Built with</dt>
+                <dd>Semantic HTML, modern CSS, vanilla JavaScript</dd>
+              </div>
+              <div class="concept-row">
+                <dt>Status</dt>
+                <dd>Concept only. Not a real company or service.</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="section section--canvas" aria-labelledby="mission-title">
+      <div class="container">
+        <div class="mission-panel reveal">
+          <span class="eyebrow eyebrow--center">Our mission</span>
+          <h2 class="mission-panel__quote" id="mission-title">Make the day-to-day feel lighter, so teams can spend more energy on the <span class="serif">work itself.</span></h2>
+          <p class="mission-panel__copy">That mission shapes every product decision in the concept. Fewer places to look. Clearer next steps. Calmer defaults. Progress you can see without chasing it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Principles -->
+    <section class="section section--white" aria-labelledby="principles-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow eyebrow--center">What we believe</span>
+          <h2 id="principles-title">Four principles behind the <span class="serif">product.</span></h2>
+          <p class="lead">These beliefs shape how Flowbase looks, feels, and behaves. They are design principles for the concept, not slogans.</p>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle reveal">
+            <div class="principle__top">
+              <span class="principle__icon" aria-hidden="true"><svg class="icon"><use href="#i-compass"></use></svg></span>
+              <span class="principle__num" aria-hidden="true">01</span>
+            </div>
+            <h3>Calm over crowded</h3>
+            <p>A workspace should lower the temperature of a busy day. We choose clarity over novelty, and signal over noise. If a feature adds attention without adding value, it does not belong.</p>
+          </article>
+
+          <article class="principle reveal" style="--delay:70ms">
+            <div class="principle__top">
+              <span class="principle__icon" aria-hidden="true"><svg class="icon"><use href="#i-target"></use></svg></span>
+              <span class="principle__num" aria-hidden="true">02</span>
+            </div>
+            <h3>Clarity over control</h3>
+            <p>Plans should help people decide what to do next, not just track whether they did it. Every view in Flowbase is designed to answer a practical question at a glance.</p>
+          </article>
+
+          <article class="principle reveal" style="--delay:140ms">
+            <div class="principle__top">
+              <span class="principle__icon" aria-hidden="true"><svg class="icon"><use href="#i-message"></use></svg></span>
+              <span class="principle__num" aria-hidden="true">03</span>
+            </div>
+            <h3>Context over noise</h3>
+            <p>Conversations belong next to the work they shape. Keeping decisions and feedback in one place means fewer things get lost and fewer questions get asked twice.</p>
+          </article>
+
+          <article class="principle reveal" style="--delay:210ms">
+            <div class="principle__top">
+              <span class="principle__icon" aria-hidden="true"><svg class="icon"><use href="#i-trending-up"></use></svg></span>
+              <span class="principle__num" aria-hidden="true">04</span>
+            </div>
+            <h3>Momentum over motion</h3>
+            <p>Busy is not the same as productive. Flowbase makes progress visible, protects focus, and helps teams end the week with a clear sense of what actually moved.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="section section--canvas" id="philosophy" aria-labelledby="philosophy-title">
+      <div class="container">
+        <div class="philosophy-grid">
+          <div class="philosophy-intro reveal">
+            <span class="eyebrow">Product philosophy</span>
+            <h2 id="philosophy-title">How we think about the <span class="serif">product.</span></h2>
+            <p class="lead">A good tool feels obvious in use and thoughtful underneath. These are the choices that guide the Flowbase concept.</p>
+          </div>
+
+          <ol class="philosophy-list reveal">
+            <li class="philosophy-item">
+              <span class="philosophy-item__num" aria-hidden="true">01</span>
+              <div>
+                <h3>Opinionated defaults, flexible views</h3>
+                <p>A new project should feel useful on day one. Flowbase starts with sensible layouts, then lets teams reshape boards, fields, and calendars as their process becomes clearer.</p>
+              </div>
+            </li>
+            <li class="philosophy-item">
+              <span class="philosophy-item__num" aria-hidden="true">02</span>
+              <div>
+                <h3>Designed for the whole team</h3>
+                <p>Product, design, engineering, marketing, and operations see different questions in the same project. The interface is built to hold all of them without turning into a control panel.</p>
+              </div>
+            </li>
+            <li class="philosophy-item">
+              <span class="philosophy-item__num" aria-hidden="true">03</span>
+              <div>
+                <h3>Fast is a feature</h3>
+                <p>Speed changes behavior. When pages load quickly and interactions respond immediately, people trust the workspace and keep it open. Performance is treated as part of the design, not an afterthought.</p>
+              </div>
+            </li>
+            <li class="philosophy-item">
+              <span class="philosophy-item__num" aria-hidden="true">04</span>
+              <div>
+                <h3>Accessible from the first pixel</h3>
+                <p>Readable contrast, semantic structure, keyboard-friendly controls, and clear focus states are part of the concept from the start. A calm workspace has to be usable by everyone.</p>
+              </div>
+            </li>
+            <li class="philosophy-item">
+              <span class="philosophy-item__num" aria-hidden="true">05</span>
+              <div>
+                <h3>A sample, not a promise</h3>
+                <p>This site is a portfolio demonstration. There is no hidden roadmap, no imaginary funding, and no invented customer stories. Just the concept and the craft behind it.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- What it is / is not -->
+    <section class="section section--white" id="what-it-is" aria-labelledby="honesty-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow eyebrow--center">A clear boundary</span>
+          <h2 id="honesty-title">What Flowbase is — and what it <span class="serif">is not.</span></h2>
+          <p class="lead">A short, honest note about the project you are looking at.</p>
+        </div>
+
+        <div class="honesty-grid">
+          <article class="honesty-card honesty-card--ink reveal">
+            <span class="honesty-card__label">What it is</span>
+            <h3>A fictional product concept</h3>
+            <ul class="honesty-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>A complete front-end portfolio sample for a team workspace</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>A study in calm, useful product design and clear writing</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>An original visual identity built with semantic HTML, CSS, and vanilla JavaScript</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>A starting point for a conversation about a real website project</li>
+            </ul>
+          </article>
+
+          <article class="honesty-card reveal" style="--delay:80ms">
+            <span class="honesty-card__label">What it is not</span>
+            <h3>Not a real business</h3>
+            <ul class="honesty-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-minus"></use></svg>Not a real company, employer, or product you can sign up for</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-minus"></use></svg>Not a working application, and it has no accounts, backend, or payment system</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-minus"></use></svg>Not a collection of real customer stories, testimonials, or business results</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-minus"></use></svg>Not affiliated with any existing company, product, or brand</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing band -->
+    <section class="section section--white section--flush-top" aria-labelledby="about-closing-title">
+      <div class="container">
+        <div class="closing-band reveal">
+          <div class="closing-band__copy">
+            <h2 id="about-closing-title">Curious how the concept comes together?</h2>
+            <p>Explore the six tools in the workspace, or get in touch to talk about the design and build behind this sample.</p>
+          </div>
+          <div class="closing-band__actions">
+            <a class="btn btn--primary" href="features.html">Explore features <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            <a class="btn btn--secondary" href="contact.html">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" aria-labelledby="footer-heading">
+    <h2 class="sr-only" id="footer-heading">Flowbase footer</h2>
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Flowbase home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 7h9.5M8 12h11M5 17h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+            </span>
+            <span class="brand-name">flow<span>base</span></span>
+          </a>
+          <p class="footer-tagline">A calmer workspace for projects, tasks, and teams that care about the work.</p>
+          <p class="footer-status"><span class="footer-status__dot" aria-hidden="true"></span>Portfolio concept · Front-end only</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Product</h3>
+          <ul class="footer-links">
+            <li><a href="features.html#projects">Project management</a></li>
+            <li><a href="features.html#tasks">Task tracking</a></li>
+            <li><a href="features.html#collaboration">Team collaboration</a></li>
+            <li><a href="features.html#workflows">Workflow organization</a></li>
+            <li><a href="features.html#reporting">Progress reporting</a></li>
+            <li><a href="features.html#calendar">Calendar planning</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Concept</h3>
+          <ul class="footer-links">
+            <li><a href="about.html#concept">About the concept</a></li>
+            <li><a href="about.html#philosophy">Design philosophy</a></li>
+            <li><a href="pricing.html#faq">Pricing questions</a></li>
+            <li><a href="contact.html#contact-form">Send a note</a></li>
+            <li><a href="pricing.html#compare">Compare plans</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-notice">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+        <span>Flowbase is a fictional SaaS website concept created for portfolio demonstration.</span>
+      </p>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom__meta">
+          <span>&copy; <span data-year>2026</span> Flowbase.</span>
+          <span aria-hidden="true">&middot;</span>
+          <span>Built with semantic HTML, CSS, and vanilla JavaScript.</span>
+        </div>
+        <a class="footer-top-link" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+/* ==========================================================================
+   Flowbase — Design tokens
+   Editorial indigo palette, three self-hosted typefaces, consistent spacing.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("../fonts/bricolage-grotesque-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("../fonts/instrument-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("../fonts/instrument-serif-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  /* Colour: ink and surfaces */
+  --ink-950: #0b1028;
+  --ink-900: #121735;
+  --ink-800: #1d2447;
+  --ink-700: #333c62;
+  --ink-600: #535d7f;
+  --ink-500: #5f6989;
+  --ink-400: #929ab7;
+  --ink-300: #bcc3d8;
+  --ink-200: #dfe3ef;
+  --ink-150: #e8ebf5;
+  --ink-100: #f0f2f8;
+  --ink-50: #f7f8fc;
+
+  --paper: #fbfcff;
+  --white: #ffffff;
+  --canvas: #f5f7fc;
+
+  /* Colour: brand indigo */
+  --indigo-800: #1b278f;
+  --indigo-700: #2839bd;
+  --indigo-600: #3246da;
+  --indigo-500: #4055ee;
+  --indigo-400: #6779f5;
+  --indigo-300: #9aa8fa;
+  --indigo-200: #c7d0fd;
+  --indigo-100: #e3e8ff;
+  --indigo-50: #f0f2ff;
+
+  /* Colour: supporting accents, used in small doses */
+  --sky-600: #146fb8;
+  --sky-500: #1e8fdf;
+  --sky-100: #dff2ff;
+  --mint-600: #0b6f5c;
+  --mint-500: #22a98e;
+  --mint-400: #55d3b8;
+  --mint-100: #dbf6ef;
+  --amber-600: #98600b;
+  --amber-500: #d9921b;
+  --amber-100: #fdf1d8;
+  --coral-500: #e46f58;
+  --coral-100: #fee8e2;
+
+  /* Colour: feedback */
+  --error: #b3263b;
+  --error-bg: #fdecef;
+  --error-border: #f3b9c3;
+  --success: #0f765a;
+  --success-bg: #e3f6ef;
+  --success-border: #a8dfcf;
+
+  /* Lines and shadows */
+  --line: #e3e7f2;
+  --line-strong: #d2d8e8;
+  --line-dark: rgba(255, 255, 255, 0.12);
+  --shadow-xs: 0 1px 2px rgba(18, 23, 53, 0.06);
+  --shadow-sm: 0 2px 6px rgba(18, 23, 53, 0.04), 0 1px 2px rgba(18, 23, 53, 0.05);
+  --shadow-md: 0 16px 36px -18px rgba(18, 23, 53, 0.22), 0 4px 12px -6px rgba(18, 23, 53, 0.08);
+  --shadow-lg: 0 44px 90px -36px rgba(24, 34, 104, 0.32), 0 18px 36px -22px rgba(24, 34, 104, 0.2);
+  --shadow-float: 0 18px 40px -16px rgba(18, 23, 53, 0.25), 0 2px 6px rgba(18, 23, 53, 0.06);
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-body: "Instrument Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
+  --text-xl: clamp(1.25rem, 1.6vw, 1.4375rem);
+  --text-2xl: clamp(1.5rem, 2.4vw, 2rem);
+  --text-3xl: clamp(2rem, 4.4vw, 3.5rem);
+  --text-4xl: clamp(2.75rem, 6.4vw, 5.25rem);
+
+  /* Spacing and layout */
+  --container: 1160px;
+  --gutter: clamp(18px, 4.6vw, 40px);
+  --section-y: clamp(4.5rem, 9vw, 8.5rem);
+  --header-h: 74px;
+
+  /* Shape */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-2xl: 36px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --speed: 220ms;
+
+  /* Focus */
+  --focus: #5266ff;
+
+  /* Layering */
+  --z-header: 100;
+  --z-overlay: 90;
+}

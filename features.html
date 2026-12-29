@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features — Projects, tasks, collaboration and more | Flowbase</title>
+  <meta name="description" content="Explore the Flowbase concept: project management, task tracking, team collaboration, workflow organization, progress reporting and calendar planning in one calm workspace.">
+  <meta name="theme-color" content="#4055ee">
+  <link rel="canonical" href="https://flowbase-portfolio.pages.dev/features.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flowbase">
+  <meta property="og:title" content="Flowbase features — One workspace for every moving part">
+  <meta property="og:description" content="Projects, tasks, conversations, reports and calendars, shown through original interface mockups.">
+  <meta property="og:url" content="https://flowbase-portfolio.pages.dev/features.html">
+  <meta property="og:image" content="https://flowbase-portfolio.pages.dev/assets/images/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Flowbase — a calmer workspace for projects, tasks and teams.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flowbase features — One workspace for every moving part">
+  <meta name="twitter:description" content="Projects, tasks, conversations, reports and calendars, shown through original interface mockups.">
+  <meta name="twitter:image" content="https://flowbase-portfolio.pages.dev/assets/images/og-cover.png">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.3 2.8 2.8 5.4-5.8"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+    <symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 13l2.2-7h11.6L20 13v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M4 13h4l1.5 3h5L16 13h4"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m4 10.5 8-6.5 8 6.5"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.5a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/><circle cx="9" cy="7.5" r="3.5"/><path d="M17 11a3 3 0 1 0 0-6"/><path d="M22 20v-1.5a4 4 0 0 0-3-3.87"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V11"/><path d="M10 20V5"/><path d="M16 20v-6"/><path d="M21 20H3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M20 15a2 2 0 0 1-2 2H8l-4 3.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20 13 13 20a2 2 0 0 1-2.8 0L4 13.8V4h9.8L20 10.2a2 2 0 0 1 0 2.8z"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.5 3 7.8 7 9.5 4-1.7 7-5 7-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m21 3-9.5 9.5"/><path d="M21 3 14.5 21l-3-7.5L4 10.5z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5"/><path d="M12 16.5h.01"/></symbol>
+    <symbol id="i-trending-up" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="4" width="7" height="7" rx="2"/><rect x="13.5" y="4" width="7" height="7" rx="2"/><rect x="3.5" y="13" width="7" height="7" rx="2"/><rect x="13.5" y="13" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M20 20v-4h-4"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  </svg>
+
+  <!-- Announcement bar -->
+  <section class="announce" data-announcement aria-label="Product announcement">
+    <div class="container announce__inner">
+      <span class="announce__tag"><span class="announce__dot" aria-hidden="true"></span>Flowbase 2.0</span>
+      <span class="announce__text">A calmer way to plan your week is here.</span>
+      <a class="announce__link" href="#workflows">See what’s new <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      <button class="announce__close" type="button" aria-label="Dismiss announcement" data-dismiss-announcement>
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- Header -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Flowbase home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 7h9.5M8 12h11M5 17h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-name">flow<span>base</span></span>
+      </a>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="features.html" aria-current="page">Features</a></li>
+          <li><a class="nav-link" href="pricing.html">Pricing</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-cta-item"><a class="btn btn--primary" href="pricing.html">See plans <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm" href="pricing.html">See plans <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu" data-nav-toggle>
+          <svg class="icon icon--menu" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Page hero -->
+    <section class="page-hero" aria-labelledby="features-hero-title">
+      <div class="container">
+        <div class="page-hero__inner">
+          <span class="eyebrow">Features</span>
+          <h1 id="features-hero-title">One workspace.<br>Every <span class="serif">moving part.</span></h1>
+          <p class="lead">Projects, tasks, conversations, and plans are stronger when they share a home. Flowbase connects the everyday details to the bigger picture, without adding another layer of busywork.</p>
+          <div class="page-hero__actions">
+            <a class="btn btn--primary btn--lg" href="#projects">See how it works <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+            <a class="btn btn--secondary btn--lg" href="pricing.html">View plans</a>
+          </div>
+          <p class="page-hero__note"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg>Six connected tools. One clear rhythm. All mockups are illustrative.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature jump navigation -->
+    <nav class="feature-nav" aria-label="Feature sections" data-spy>
+      <div class="container feature-nav__inner">
+        <a class="is-active" href="#projects">Projects</a>
+        <a href="#tasks">Tasks</a>
+        <a href="#collaboration">Collaboration</a>
+        <a href="#workflows">Workflows</a>
+        <a href="#reporting">Reporting</a>
+        <a href="#calendar">Calendar</a>
+      </div>
+    </nav>
+
+    <!-- 01 Projects -->
+    <section class="feature-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="feature-row">
+          <div class="feature-copy reveal">
+            <span class="eyebrow">01 · Project management</span>
+            <h2 id="projects-title">Every project has a home that <span class="serif">makes sense.</span></h2>
+            <p>Open a project and see the whole picture: the goal, the people, the milestones, and the work in motion. No more piecing the story together from five different tools.</p>
+            <ul class="feature-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Briefs, files, and decisions stored beside the work</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Milestones, owners, and due dates visible at a glance</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Flexible views that fit the shape of each project</li>
+            </ul>
+            <a class="link-arrow" href="#tasks">Next: Task tracking <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+
+          <div class="feature-visual reveal">
+            <div class="mock-window" role="img" aria-label="Project overview mockup showing four projects with progress bars, statuses, and team members.">
+              <div class="mock-window__bar" aria-hidden="true">
+                <span class="app-dots"><span class="app-dot"></span><span class="app-dot"></span><span class="app-dot"></span></span>
+                <span class="mock-window__title">Projects · Overview</span>
+                <span class="mock-window__tool">All projects</span>
+              </div>
+              <div class="mock-window__body mock-window__body--canvas">
+                <div class="mock-head">
+                  <div>
+                    <strong>Good morning, Maya</strong>
+                    <span>3 projects moving this week</span>
+                  </div>
+                  <span class="ui-btn ui-btn--primary"><svg class="icon"><use href="#i-plus"></use></svg>New project</span>
+                </div>
+
+                <div class="mock-projects-grid">
+                  <div class="mock-project-card mock-project-card--active">
+                    <div class="mock-project-card__head">
+                      <span class="ui-glyph">A</span>
+                      <strong>Atlas launch</strong>
+                      <span class="pill pill--mint">On track</span>
+                    </div>
+                    <p class="mock-project-card__desc">Website &amp; product launch</p>
+                    <div>
+                      <div class="mock-progress"><i style="width:72%"></i></div>
+                      <div class="mock-progress__meta"><span><strong>72%</strong> complete</span><span>Due 24 Oct</span></div>
+                    </div>
+                    <div class="mock-project-card__foot">
+                      <span class="avatar-stack">
+                        <span class="avatar avatar--sm avatar--a">MC</span>
+                        <span class="avatar avatar--sm avatar--b">JL</span>
+                        <span class="avatar avatar--sm avatar--c">PN</span>
+                      </span>
+                      <span class="mock-count">12 tasks</span>
+                    </div>
+                  </div>
+
+                  <div class="mock-project-card">
+                    <div class="mock-project-card__head">
+                      <span class="ui-glyph ui-glyph--amber">W</span>
+                      <strong>Website refresh</strong>
+                      <span class="pill pill--indigo">In progress</span>
+                    </div>
+                    <p class="mock-project-card__desc">Brand &amp; content update</p>
+                    <div>
+                      <div class="mock-progress mock-progress--amber"><i style="width:48%"></i></div>
+                      <div class="mock-progress__meta"><span><strong>48%</strong> complete</span><span>Due 7 Nov</span></div>
+                    </div>
+                    <div class="mock-project-card__foot">
+                      <span class="avatar-stack">
+                        <span class="avatar avatar--sm avatar--b">JL</span>
+                        <span class="avatar avatar--sm avatar--d">SO</span>
+                      </span>
+                      <span class="mock-count">9 tasks</span>
+                    </div>
+                  </div>
+
+                  <div class="mock-project-card">
+                    <div class="mock-project-card__head">
+                      <span class="ui-glyph ui-glyph--mint">Q</span>
+                      <strong>Q3 campaign</strong>
+                      <span class="pill pill--indigo">In progress</span>
+                    </div>
+                    <p class="mock-project-card__desc">Content &amp; demand program</p>
+                    <div>
+                      <div class="mock-progress mock-progress--mint"><i style="width:61%"></i></div>
+                      <div class="mock-progress__meta"><span><strong>61%</strong> complete</span><span>Due 31 Oct</span></div>
+                    </div>
+                    <div class="mock-project-card__foot">
+                      <span class="avatar-stack">
+                        <span class="avatar avatar--sm avatar--d">SO</span>
+                        <span class="avatar avatar--sm avatar--a">MC</span>
+                      </span>
+                      <span class="mock-count">8 tasks</span>
+                    </div>
+                  </div>
+
+                  <div class="mock-project-card">
+                    <div class="mock-project-card__head">
+                      <span class="ui-glyph ui-glyph--sky">C</span>
+                      <strong>Client portal</strong>
+                      <span class="pill pill--amber">Planning</span>
+                    </div>
+                    <p class="mock-project-card__desc">Research &amp; discovery</p>
+                    <div>
+                      <div class="mock-progress mock-progress--sky"><i style="width:26%"></i></div>
+                      <div class="mock-progress__meta"><span><strong>26%</strong> complete</span><span>Due 12 Dec</span></div>
+                    </div>
+                    <div class="mock-project-card__foot">
+                      <span class="avatar-stack">
+                        <span class="avatar avatar--sm avatar--c">PN</span>
+                        <span class="avatar avatar--sm avatar--e">AK</span>
+                      </span>
+                      <span class="mock-count">5 tasks</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Tasks -->
+    <section class="feature-section feature-section--canvas" id="tasks" aria-labelledby="tasks-title">
+      <div class="container">
+        <div class="feature-row feature-row--reverse">
+          <div class="feature-copy reveal">
+            <span class="eyebrow">02 · Task tracking</span>
+            <h2 id="tasks-title">Small steps, clearly <span class="serif">owned.</span></h2>
+            <p>A task should answer three questions fast: what needs doing, who owns it, and when it is due. Flowbase adds the context that makes those answers useful.</p>
+            <ul class="feature-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Priorities, due dates, labels, and assignees in one place</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Checklists that turn a big ask into a clear finish line</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Subtasks and dependencies that keep work moving in order</li>
+            </ul>
+            <a class="link-arrow" href="#collaboration">Next: Team collaboration <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+
+          <div class="feature-visual reveal">
+            <div class="mock-window" role="img" aria-label="Task detail mockup showing a homepage copy task with a high-priority label, due date, assignee, checklist, and a teammate comment.">
+              <div class="mock-window__bar" aria-hidden="true">
+                <span class="app-dots"><span class="app-dot"></span><span class="app-dot"></span><span class="app-dot"></span></span>
+                <span class="mock-window__title">Tasks · Atlas launch</span>
+                <span class="mock-window__tool">FB-142</span>
+              </div>
+              <div class="mock-window__body mock-window__body--canvas">
+                <div class="mock-task-card">
+                  <div class="mock-task-card__top">
+                    <span class="ui-check"></span>
+                    <div class="mock-task-card__title">
+                      <h4>Finalize homepage hero copy</h4>
+                      <p>Atlas launch · Created by Maya Chen</p>
+                    </div>
+                    <span class="pill pill--coral">High</span>
+                  </div>
+
+                  <div class="mock-meta-row">
+                    <span class="meta-chip"><svg class="icon"><use href="#i-calendar"></use></svg>Due today</span>
+                    <span class="meta-chip"><span class="avatar avatar--sm avatar--a">MC</span>Maya Chen</span>
+                    <span class="meta-chip"><svg class="icon"><use href="#i-tag"></use></svg>Content</span>
+                  </div>
+
+                  <div class="mock-subtasks">
+                    <p class="mock-label">Checklist <span>3 of 4 complete</span></p>
+                    <div class="mock-subtask-row is-done">
+                      <span class="ui-check is-done"><svg class="icon"><use href="#i-check"></use></svg></span>
+                      <span>Review the project brief</span>
+                      <span class="avatar avatar--sm avatar--a">MC</span>
+                    </div>
+                    <div class="mock-subtask-row is-done">
+                      <span class="ui-check is-done"><svg class="icon"><use href="#i-check"></use></svg></span>
+                      <span>Draft three headline directions</span>
+                      <span class="avatar avatar--sm avatar--a">MC</span>
+                    </div>
+                    <div class="mock-subtask-row is-done">
+                      <span class="ui-check is-done"><svg class="icon"><use href="#i-check"></use></svg></span>
+                      <span>Test the options with Design</span>
+                      <span class="avatar avatar--sm avatar--b">JL</span>
+                    </div>
+                    <div class="mock-subtask-row">
+                      <span class="ui-check"></span>
+                      <span>Publish final copy</span>
+                      <span class="avatar avatar--sm avatar--d">SO</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mock-activity">
+                  <span class="avatar avatar--sm avatar--b">JL</span>
+                  <div class="mock-activity__bubble">
+                    <div class="mock-activity__head"><strong>Jordan Lee</strong><span>12 minutes ago</span></div>
+                    <p>Added two new headline options to the brief. Option B feels closest to the tone we agreed on.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Collaboration -->
+    <section class="feature-section" id="collaboration" aria-labelledby="collaboration-title">
+      <div class="container">
+        <div class="feature-row">
+          <div class="feature-copy reveal">
+            <span class="eyebrow">03 · Team collaboration</span>
+            <h2 id="collaboration-title">Conversations that stay <span class="serif">attached to the work.</span></h2>
+            <p>No more screenshotting a task into a chat app. Ask a question, mention a teammate, and record the decision right where the work lives.</p>
+            <ul class="feature-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Threaded comments with mentions and clear ownership</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Decisions and reactions saved beside each task</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>A shared activity feed that replaces status chasing</li>
+            </ul>
+            <a class="link-arrow" href="#workflows">Next: Workflow organization <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+
+          <div class="feature-visual reveal">
+            <div class="mock-window" role="img" aria-label="Task comment thread mockup showing three teammates discussing and resolving a copy decision.">
+              <div class="mock-window__bar" aria-hidden="true">
+                <span class="app-dots"><span class="app-dot"></span><span class="app-dot"></span><span class="app-dot"></span></span>
+                <span class="mock-window__title">Task · Review onboarding flow</span>
+                <span class="mock-window__tool mock-window__tool--live">3 viewing</span>
+              </div>
+              <div class="mock-window__body mock-window__body--canvas">
+                <div class="thread-msg">
+                  <span class="avatar avatar--b">JL</span>
+                  <div class="thread-msg__content">
+                    <div class="thread-msg__head"><strong>Jordan Lee</strong><time>10:42</time></div>
+                    <div class="thread-bubble">Could we shorten step two? The copy feels heavier than the rest of the flow.</div>
+                    <div class="thread-msg__foot">
+                      <span class="reaction reaction--indigo"><svg class="icon"><use href="#i-check"></use></svg>Agree · 3</span>
+                      <span class="reaction"><svg class="icon"><use href="#i-message"></use></svg>Reply</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="thread-msg thread-msg--accent">
+                  <span class="avatar avatar--a">MC</span>
+                  <div class="thread-msg__content">
+                    <div class="thread-msg__head"><strong>Maya Chen</strong><time>10:48</time></div>
+                    <div class="thread-bubble">Agreed. I tested a shorter line in the prototype and it reads much faster. Dropping it in now.</div>
+                    <div class="thread-msg__foot">
+                      <span class="reaction reaction--resolved"><svg class="icon"><use href="#i-check"></use></svg>Marked as a decision</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="thread-msg">
+                  <span class="avatar avatar--c">PN</span>
+                  <div class="thread-msg__content">
+                    <div class="thread-msg__head"><strong>Priya Nair</strong><time>11:03</time></div>
+                    <div class="thread-bubble">The shorter version gets my vote too. Approving from here so this one can move.</div>
+                    <div class="thread-msg__foot">
+                      <span class="reaction reaction--resolved"><svg class="icon"><use href="#i-check"></use></svg>Resolved</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mock-composer" aria-hidden="true">
+                  <span>Reply to the thread…</span>
+                  <span class="ui-btn ui-btn--primary"><svg class="icon"><use href="#i-send"></use></svg>Send</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Workflows -->
+    <section class="feature-section feature-section--canvas" id="workflows" aria-labelledby="workflows-title">
+      <div class="container">
+        <div class="feature-row feature-row--reverse">
+          <div class="feature-copy reveal">
+            <span class="eyebrow">04 · Workflow organization</span>
+            <h2 id="workflows-title">A board that moves the way your team <span class="serif">thinks.</span></h2>
+            <p>Start with a simple kanban board, then shape it around your process. Columns show the real stages of your work, while small automations handle the routine handoffs.</p>
+            <ul class="feature-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Custom columns, statuses, and work-in-progress limits</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Automations for reviews, handoffs, and reminders</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>One-click switches between board, list, and timeline views</li>
+            </ul>
+            <a class="link-arrow" href="#reporting">Next: Progress reporting <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+
+          <div class="feature-visual reveal">
+            <div class="mock-window" role="img" aria-label="Workflow board mockup with To do, In progress and Done columns, task cards, and an automation rule.">
+              <div class="mock-window__bar" aria-hidden="true">
+                <span class="app-dots"><span class="app-dot"></span><span class="app-dot"></span><span class="app-dot"></span></span>
+                <span class="mock-window__title">Workflow · Atlas launch</span>
+                <span class="mock-window__tool"><svg class="icon"><use href="#i-grid"></use></svg>Board</span>
+              </div>
+              <div class="mock-window__body mock-window__body--canvas">
+                <div class="mock-board">
+                  <div class="mock-col">
+                    <div class="mock-col__head"><i></i>To do <span class="mock-col__count">2</span><span class="mock-col__plus">+</span></div>
+                    <div class="mock-kcard">
+                      <span class="mock-kcard__tag mock-kcard__tag--amber">Content</span>
+                      Draft launch email
+                      <div class="mock-kcard__foot"><span><svg class="icon"><use href="#i-calendar"></use></svg>Fri</span><span class="avatar avatar--sm avatar--d">SO</span></div>
+                    </div>
+                    <div class="mock-kcard">
+                      <span class="mock-kcard__tag mock-kcard__tag--mint">Build</span>
+                      QA mobile navigation
+                      <div class="mock-kcard__foot"><span><svg class="icon"><use href="#i-calendar"></use></svg>Thu</span><span class="avatar avatar--sm avatar--c">PN</span></div>
+                    </div>
+                    <div class="mock-add-card">+ Add a card</div>
+                  </div>
+
+                  <div class="mock-col">
+                    <div class="mock-col__head"><i></i>In progress <span class="mock-col__count">1</span><span class="mock-col__plus">+</span></div>
+                    <div class="mock-kcard mock-kcard--active">
+                      <span class="mock-kcard__tag mock-kcard__tag--amber">Content</span>
+                      Finalize homepage hero copy
+                      <span class="bar"><i style="width:64%"></i></span>
+                      <div class="mock-kcard__foot"><span><svg class="icon"><use href="#i-calendar"></use></svg>Today</span><span class="avatar avatar--sm avatar--a">MC</span></div>
+                    </div>
+                    <div class="mock-add-card">+ Add a card</div>
+                  </div>
+
+                  <div class="mock-col">
+                    <div class="mock-col__head"><i></i>Done <span class="mock-col__count">2</span><span class="mock-col__plus">+</span></div>
+                    <div class="mock-kcard mock-kcard--done">
+                      <span class="mock-kcard__tag">Design</span>
+                      <span class="mock-kcard__title">Review onboarding flow</span>
+                      <div class="mock-kcard__foot"><span><svg class="icon"><use href="#i-check-circle"></use></svg>Done</span><span class="avatar avatar--sm avatar--b">JL</span></div>
+                    </div>
+                    <div class="mock-kcard mock-kcard--done">
+                      <span class="mock-kcard__tag">Design</span>
+                      <span class="mock-kcard__title">Moodboard sign-off</span>
+                      <div class="mock-kcard__foot"><span><svg class="icon"><use href="#i-check-circle"></use></svg>Done</span><span class="avatar avatar--sm avatar--a">MC</span></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mock-automation">
+                  <svg class="icon" aria-hidden="true"><use href="#i-bolt"></use></svg>
+                  <span>When status changes to <strong>In review</strong>, notify the Design team</span>
+                  <span class="pill">Automation on</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 Reporting -->
+    <section class="feature-section" id="reporting" aria-labelledby="reporting-title">
+      <div class="container">
+        <div class="feature-row">
+          <div class="feature-copy reveal">
+            <span class="eyebrow">05 · Progress reporting</span>
+            <h2 id="reporting-title">Know what moved, <span class="serif">without asking around.</span></h2>
+            <p>Reports should answer real questions, not just fill a dashboard. See what finished this week, where work is piling up, and which tasks need attention before they slip.</p>
+            <ul class="feature-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Weekly completion and velocity trends</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Workload and status breakdowns by project</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Shareable summaries for your weekly review</li>
+            </ul>
+            <a class="link-arrow" href="#calendar">Next: Calendar planning <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+
+          <div class="feature-visual reveal">
+            <div class="mock-window" role="img" aria-label="Weekly reporting mockup showing 48 tasks completed, 86 percent on-time delivery, a team velocity chart, task status, and workload bars.">
+              <div class="mock-window__bar" aria-hidden="true">
+                <span class="app-dots"><span class="app-dot"></span><span class="app-dot"></span><span class="app-dot"></span></span>
+                <span class="mock-window__title">Reports · Weekly review</span>
+                <span class="mock-window__tool">13–17 Oct</span>
+              </div>
+              <div class="mock-window__body mock-window__body--canvas">
+                <div class="report-grid">
+                  <div class="report-card">
+                    <div class="report-card__head">
+                      <div>
+                        <span>Tasks completed</span>
+                        <strong>48</strong>
+                      </div>
+                      <span class="report-trend"><svg class="icon"><use href="#i-trending-up"></use></svg>+12%</span>
+                    </div>
+                    <div class="mock-progress__meta"><span>Last week</span><strong>43</strong></div>
+                  </div>
+
+                  <div class="report-card">
+                    <div class="report-card__head">
+                      <div>
+                        <span>On-time delivery</span>
+                        <strong>86%</strong>
+                      </div>
+                      <span class="report-trend report-trend--neutral">Goal 85%</span>
+                    </div>
+                    <div class="mock-progress" style="margin-top:10px"><i style="width:86%"></i></div>
+                    <div class="mock-progress__meta"><span>22 of 26 tasks</span><span>on time</span></div>
+                  </div>
+
+                  <div class="report-card report-card--chart">
+                    <div class="report-card__head">
+                      <div>
+                        <span>Team velocity</span>
+                        <strong>Tasks per week</strong>
+                      </div>
+                      <div class="report-legend" aria-hidden="true">
+                        <span><i></i>Completed</span>
+                        <span><i class="is-light"></i>Planned</span>
+                      </div>
+                    </div>
+                    <div class="chart" aria-hidden="true">
+                      <div class="chart__col"><div class="chart__bars"><i class="chart__bar" style="--h:58%"></i><i class="chart__bar chart__bar--strong" style="--h:44%"></i></div><span>W1</span></div>
+                      <div class="chart__col"><div class="chart__bars"><i class="chart__bar" style="--h:66%"></i><i class="chart__bar chart__bar--strong" style="--h:58%"></i></div><span>W2</span></div>
+                      <div class="chart__col"><div class="chart__bars"><i class="chart__bar" style="--h:62%"></i><i class="chart__bar chart__bar--strong" style="--h:68%"></i></div><span>W3</span></div>
+                      <div class="chart__col"><div class="chart__bars"><i class="chart__bar" style="--h:76%"></i><i class="chart__bar chart__bar--strong" style="--h:72%"></i></div><span>W4</span></div>
+                      <div class="chart__col"><div class="chart__bars"><i class="chart__bar" style="--h:82%"></i><i class="chart__bar chart__bar--strong" style="--h:80%"></i></div><span>W5</span></div>
+                      <div class="chart__col"><div class="chart__bars"><i class="chart__bar" style="--h:84%"></i><i class="chart__bar chart__bar--strong" style="--h:96%"></i></div><span>W6</span></div>
+                    </div>
+                  </div>
+
+                  <div class="report-card">
+                    <div class="report-card__head">
+                      <div>
+                        <span>Tasks by status</span>
+                        <strong>25</strong>
+                      </div>
+                    </div>
+                    <div class="report-donut">
+                      <div class="ring" style="--p:72"><span>72%</span></div>
+                      <ul>
+                        <li><i></i>Completed <strong>18</strong></li>
+                        <li><i></i>In review <strong>4</strong></li>
+                        <li><i></i>Blocked <strong>3</strong></li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="report-card">
+                    <div class="report-card__head">
+                      <div>
+                        <span>Team workload</span>
+                        <strong>This week</strong>
+                      </div>
+                    </div>
+                    <div class="mock-workload">
+                      <div class="mock-workload__row"><span>Design</span><span class="bar"><i style="width:78%"></i></span><span>78%</span></div>
+                      <div class="mock-workload__row"><span>Content</span><span class="bar bar--amber"><i style="width:64%"></i></span><span>64%</span></div>
+                      <div class="mock-workload__row"><span>Build</span><span class="bar bar--mint"><i style="width:52%"></i></span><span>52%</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 Calendar -->
+    <section class="feature-section feature-section--canvas" id="calendar" aria-labelledby="calendar-title">
+      <div class="container">
+        <div class="feature-row feature-row--reverse">
+          <div class="feature-copy reveal">
+            <span class="eyebrow">06 · Calendar planning</span>
+            <h2 id="calendar-title">Make space for the week you <span class="serif">want.</span></h2>
+            <p>Deadlines, meetings, and focus time in one calm view. See how the week actually looks before it fills up, and move work before it becomes a crunch.</p>
+            <ul class="feature-list">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Month and week views with project deadlines</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Simple scheduling for tasks and focus blocks</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg>Daily agenda summaries so everyone knows what is next</li>
+            </ul>
+            <a class="link-arrow" href="pricing.html">See how the tools are packaged <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+
+          <div class="feature-visual reveal">
+            <div class="mock-window" role="img" aria-label="Monthly calendar mockup for October 2026 with color-coded events and a daily agenda.">
+              <div class="mock-window__bar" aria-hidden="true">
+                <span class="app-dots"><span class="app-dot"></span><span class="app-dot"></span><span class="app-dot"></span></span>
+                <span class="mock-window__title">Calendar · Team plan</span>
+                <span class="mock-window__tool">Month</span>
+              </div>
+              <div class="mock-window__body mock-window__body--canvas">
+                <div class="mock-cal__head">
+                  <span class="mock-cal__month"><svg class="icon"><use href="#i-calendar"></use></svg>October 2026</span>
+                  <span class="mock-cal__nav" aria-hidden="true">
+                    <span><svg class="icon"><use href="#i-chevron-left"></use></svg></span>
+                    <span><svg class="icon"><use href="#i-chevron-right"></use></svg></span>
+                  </span>
+                </div>
+
+                <div class="mock-cal__dow" aria-hidden="true">
+                  <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                </div>
+
+                <div class="mock-cal__grid" aria-hidden="true">
+                  <div class="mock-cal__day is-muted">28</div>
+                  <div class="mock-cal__day is-muted">29</div>
+                  <div class="mock-cal__day is-muted">30</div>
+                  <div class="mock-cal__day">1</div>
+                  <div class="mock-cal__day">2<span class="cal-event cal-event--amber">Copy</span></div>
+                  <div class="mock-cal__day is-weekend">3<span class="cal-event">Design</span></div>
+                  <div class="mock-cal__day is-weekend">4</div>
+
+                  <div class="mock-cal__day">5</div>
+                  <div class="mock-cal__day">6</div>
+                  <div class="mock-cal__day">7<span class="cal-event">Sprint</span></div>
+                  <div class="mock-cal__day">8</div>
+                  <div class="mock-cal__day">9<span class="cal-event cal-event--mint">Sync</span></div>
+                  <div class="mock-cal__day is-weekend">10</div>
+                  <div class="mock-cal__day is-weekend">11</div>
+
+                  <div class="mock-cal__day">12</div>
+                  <div class="mock-cal__day">13</div>
+                  <div class="mock-cal__day">14</div>
+                  <div class="mock-cal__day is-today">15<span class="cal-event">Review</span></div>
+                  <div class="mock-cal__day">16<span class="cal-event cal-event--amber">Freeze</span></div>
+                  <div class="mock-cal__day is-weekend">17</div>
+                  <div class="mock-cal__day is-weekend">18</div>
+
+                  <div class="mock-cal__day">19</div>
+                  <div class="mock-cal__day">20</div>
+                  <div class="mock-cal__day">21<span class="cal-event cal-event--mint">QA</span></div>
+                  <div class="mock-cal__day">22</div>
+                  <div class="mock-cal__day">23</div>
+                  <div class="mock-cal__day is-weekend">24<span class="cal-event cal-event--coral">Launch</span></div>
+                  <div class="mock-cal__day is-weekend">25</div>
+
+                  <div class="mock-cal__day">26</div>
+                  <div class="mock-cal__day">27</div>
+                  <div class="mock-cal__day">28</div>
+                  <div class="mock-cal__day">29<span class="cal-event">Retro</span></div>
+                  <div class="mock-cal__day">30</div>
+                  <div class="mock-cal__day is-weekend">31</div>
+                  <div class="mock-cal__day is-weekend is-muted">1</div>
+                </div>
+
+                <div class="mock-agenda">
+                  <div class="mock-agenda__item">
+                    <time>10:00</time>
+                    <div><strong>Design critique</strong><span>Atlas launch</span></div>
+                  </div>
+                  <div class="mock-agenda__item">
+                    <time>13:30</time>
+                    <div><strong>Copy review</strong><span>Atlas launch</span></div>
+                  </div>
+                  <div class="mock-agenda__item">
+                    <time>15:00</time>
+                    <div><strong>Launch sync</strong><span>Whole team</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Foundations -->
+    <section class="foundations" aria-labelledby="foundations-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Built into every screen</span>
+          <h2 id="foundations-title">Thoughtful under the hood, too.</h2>
+          <p>The details you do not see are part of the product experience. These principles guide how the Flowbase interface is designed and built.</p>
+        </div>
+
+        <div class="foundations-grid">
+          <article class="foundation reveal">
+            <span class="foundation__icon" aria-hidden="true"><svg class="icon"><use href="#i-bolt"></use></svg></span>
+            <h3>Fast by default</h3>
+            <p>Lightweight pages and responsive interactions keep the workspace out of your way.</p>
+          </article>
+          <article class="foundation reveal" style="--delay:60ms">
+            <span class="foundation__icon" aria-hidden="true"><svg class="icon"><use href="#i-eye"></use></svg></span>
+            <h3>Accessible by design</h3>
+            <p>Semantic structure, visible focus states, and readable contrast come standard.</p>
+          </article>
+          <article class="foundation reveal" style="--delay:120ms">
+            <span class="foundation__icon" aria-hidden="true"><svg class="icon"><use href="#i-message"></use></svg></span>
+            <h3>Calm notifications</h3>
+            <p>Updates are grouped and prioritized, so only what needs you interrupts the day.</p>
+          </article>
+          <article class="foundation reveal" style="--delay:180ms">
+            <span class="foundation__icon" aria-hidden="true"><svg class="icon"><use href="#i-grid"></use></svg></span>
+            <h3>Flexible views</h3>
+            <p>Switch between board, list, calendar, and report views without losing your place.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="section section--white" aria-labelledby="features-cta-title">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <div class="cta-panel__content">
+            <span class="eyebrow eyebrow--light">See it all together</span>
+            <h2 id="features-cta-title">Find the calm in your team’s <span class="serif">busy week.</span></h2>
+            <p class="cta-panel__copy">See how the six tools fit together, or compare the illustrative plans to find a sensible starting point for a team like yours.</p>
+            <div class="cta-panel__actions">
+              <a class="btn btn--light btn--lg" href="pricing.html">Explore the plans <svg class="icon icon--arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+              <a class="btn btn--outline-light btn--lg" href="contact.html">Ask a question</a>
+            </div>
+            <p class="cta-panel__note"><svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>Flowbase is a fictional concept created for portfolio demonstration.</p>
+          </div>
+          <div class="cta-art" aria-hidden="true">
+            <div class="cta-art__card cta-art__card--front">
+              <span class="cta-art__check"><svg class="icon"><use href="#i-check"></use></svg></span>
+              Plan the week together
+              <span class="cta-art__meta">Ready</span>
+            </div>
+            <div class="cta-art__group">
+              <div class="cta-art__card cta-art__card--plain">
+                <span class="cta-art__check"><svg class="icon"><use href="#i-layers"></use></svg></span>
+                12 tasks in motion
+                <span class="cta-art__meta">This week</span>
+              </div>
+              <div class="cta-art__card cta-art__card--plain">
+                <span class="cta-art__check"><svg class="icon"><use href="#i-refresh"></use></svg></span>
+                Review what moved
+                <span class="cta-art__meta">Friday</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" aria-labelledby="footer-heading">
+    <h2 class="sr-only" id="footer-heading">Flowbase footer</h2>
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Flowbase home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M5 7h9.5M8 12h11M5 17h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+            </span>
+            <span class="brand-name">flow<span>base</span></span>
+          </a>
+          <p class="footer-tagline">A calmer workspace for projects, tasks, and teams that care about the work.</p>
+          <p class="footer-status"><span class="footer-status__dot" aria-hidden="true"></span>Portfolio concept · Front-end only</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Product</h3>
+          <ul class="footer-links">
+            <li><a href="features.html#projects">Project management</a></li>
+            <li><a href="features.html#tasks">Task tracking</a></li>
+            <li><a href="features.html#collaboration">Team collaboration</a></li>
+            <li><a href="features.html#workflows">Workflow organization</a></li>
+            <li><a href="features.html#reporting">Progress reporting</a></li>
+            <li><a href="features.html#calendar">Calendar planning</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Concept</h3>
+          <ul class="footer-links">
+            <li><a href="about.html#concept">About the concept</a></li>
+            <li><a href="about.html#philosophy">Design philosophy</a></li>
+            <li><a href="pricing.html#faq">Pricing questions</a></li>
+            <li><a href="contact.html#contact-form">Send a note</a></li>
+            <li><a href="pricing.html#compare">Compare plans</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="footer-notice">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+        <span>Flowbase is a fictional SaaS website concept created for portfolio demonstration.</span>
+      </p>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom__meta">
+          <span>&copy; <span data-year>2026</span> Flowbase.</span>
+          <span aria-hidden="true">&middot;</span>
+          <span>Built with semantic HTML, CSS, and vanilla JavaScript.</span>
+        </div>
+        <a class="footer-top-link" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
